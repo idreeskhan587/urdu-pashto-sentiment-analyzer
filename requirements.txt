@@ -1,0 +1,5 @@
+gradio
+joblib
+numpy
+scipy
+scikit-learn==REPLACE_WITH_YOUR_COLAB_VERSION
