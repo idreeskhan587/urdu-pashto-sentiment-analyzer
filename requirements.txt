@@ -2,4 +2,4 @@ gradio
 joblib
 numpy
 scipy
-scikit-learn==REPLACE_WITH_YOUR_COLAB_VERSION
+scikit-learn==scikit-learn==1.6.1
